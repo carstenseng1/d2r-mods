@@ -9,9 +9,9 @@ Normal Gem			1						gsv	3	gsy	3	gsb	3	gsg	3	gsr	3	gsw	3	sku	2																0
 Flawless Gem			1						gzv	3	gly	3	glb	3	glg	3	glr	3	glw	3	skl	2																0
 Perfect Gem			1						gpv	3	gpy	3	gpb	3	gpg	3	gpr	3	gpw	3	skz	2																0
 Ammo			1						aqv	1	cqv	1																										0
-Misc 0			1						key	16	tsc	2	isc	6	opl	4	gpl	2	tc0	16	Herb	18																0
-Misc 1			1						key	16	tsc	2	isc	6	opm	4	gpm	2	tc0	16	Herb	18																0
-Misc 2			1						key	16	tsc	2	isc	6	ops	4	gps	2	tc0	16	Herb	18																0
+Misc 0			1						key	24	tsc	4	isc	12	opl	8	gpl	4	tc0	24	Herb	52																0
+Misc 1			1						key	24	tsc	4	isc	12	opm	8	gpm	4	tc0	24	Herb	52																0
+Misc 2			1						key	24	tsc	4	isc	12	ops	8	gps	4	tc0	24	Herb	52																0
 Hpotion 1			1						hp1	7	hp2	2	mp1	3	mp2	2	rvs	1	Potion Resist	1																		0
 Hpotion 2			1						hp1	3	hp2	4	hp3	2	mp1	1	mp2	2	mp3	2	rvs	1	Potion Resist	1														0
 Hpotion 3			1						hp2	3	hp3	4	hp4	2	mp2	1	mp3	2	mp4	2	rvs	1	Potion Resist	1														0
@@ -52,21 +52,21 @@ Ancient Statue 2	41	92	1					0	ua2	18	ua1	1	ua3	1																								0
 Ancient Statue 3	41	92	1					0	ua3	18	ua2	1	ua4	1																								0
 Ancient Statue 4	41	92	1					0	ua4	18	ua3	1	ua5	1																								0
 Ancient Statue 5	41	92	1					0	ua5	18	ua4	1	ua3	1																								0
-Act 1 Junk			1						Potion 1	4	Misc 0	8	Ammo	4																								0
-Act 2 Junk			1						Act 1 Junk	2	Potion 2	4	Misc 0	6	Ammo	4																						0
-Act 3 Junk			1						Act 2 Junk	2	Potion 3	4	Misc 1	6	Ammo	4																						0
-Act 4 Junk			1						Act 3 Junk	2	Potion 4	4	Misc 1	6	Ammo	4																						0
-Act 5 Junk			1						Act 4 Junk	2	Potion 5	4	Misc 2	6	Ammo	4																						0
-Act 1 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 2 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 3 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 4 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 5 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 1 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 2 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 3 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 4 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
-Act 5 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	6	Ammo	4																						0
+Act 1 Junk			1						Potion 1	4	Misc 0	24	Ammo	4																								0
+Act 2 Junk			1						Act 1 Junk	2	Potion 2	4	Misc 0	22	Ammo	4																						0
+Act 3 Junk			1						Act 2 Junk	2	Potion 3	4	Misc 1	22	Ammo	4																						0
+Act 4 Junk			1						Act 3 Junk	2	Potion 4	4	Misc 1	22	Ammo	4																						0
+Act 5 Junk			1						Act 4 Junk	2	Potion 5	4	Misc 2	22	Ammo	4																						0
+Act 1 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 2 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 3 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 4 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 5 (N) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 1 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 2 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 3 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 4 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
+Act 5 (H) Junk			1						Act 5 Junk	2	Potion 6	4	Misc 2	22	Ammo	4																						0
 Sunder Charms			1						PreCrafted Cold Rupture	30	PreCrafted Flame Rift	30	PreCrafted Crack of the Heavens	20	PreCrafted Rotting Fissure	12	PreCrafted Bone Break	6	PreCrafted Black Cleft	3												cond('MonsterTestElite', herald)	2	2	1			0
 Herald Charm 1			1						Act 5 (H) Junk	3	gld,mul=2048	2																										0
 Herald Charm 2			1						Act 5 (H) Junk	3	gld,mul=2048	2	Herald Charm 1	2																								0
@@ -322,51 +322,51 @@ Act 2 (H) Good	5	72	1						Jewelry C	60	Chipped Gem	4	Flawed Gem	10	Normal Gem	1
 Act 3 (H) Good	5	78	1						Jewelry C	60	Chipped Gem	4	Flawed Gem	10	Normal Gem	14	Flawless Gem	28	Runes 15	14																		0
 Act 4 (H) Good	5	82	1						Jewelry C	60	Chipped Gem	4	Flawed Gem	10	Normal Gem	14	Flawless Gem	28	Runes 16	14																		0
 Act 5 (H) Good	5	85	1						Jewelry C	60	Chipped Gem	4	Flawed Gem	10	Normal Gem	14	Flawless Gem	28	Runes 17	14																		0
-Act 1 Chest A	6	0	4					70	gld	32	Act 1 Junk	16	Act 1 Equip A	8	Act 1 Good	2																						0
-Act 1 Chest B	6	5	4					70	gld	32	Act 1 Junk	16	Act 1 Equip B	8	Act 1 Good	2																						0
-Act 1 Chest C	6	9	4					58	gld	32	Act 1 Junk	16	Act 2 Junk	4	Act 1 Equip C	16	Act 1 Good	2																				0
-Act 2 Chest A	6	12	4					70	gld	32	Act 2 Junk	16	Act 2 Equip A	8	Act 2 Good	2																						0
-Act 2 Chest B	6	15	4					70	gld	32	Act 2 Junk	16	Act 2 Equip B	8	Act 2 Good	2																						0
-Act 2 Chest C	6	18	4					58	gld	32	Act 2 Junk	16	Act 3 Junk	4	Act 2 Equip C	16	Act 2 Good	2																				0
-Act 3 Chest A	6	20	4					70	gld	32	Act 3 Junk	16	Act 3 Equip A	8	Act 3 Good	2																						0
-Act 3 Chest B	6	22	4					70	gld	32	Act 3 Junk	16	Act 3 Equip B	8	Act 3 Good	2																						0
-Act 3 Chest C	6	24	4					70	gld	32	Act 3 Junk	16	Act 3 Equip C	8	Act 3 Good	2																						0
-Act 4 Chest A	6	26	4					70	gld	32	Act 4 Junk	16	Act 4 Equip A	8	Act 4 Good	2																						0
-Act 4 Chest B	6	28	4					70	gld	32	Act 4 Junk	16	Act 4 Equip B	8	Act 4 Good	2																						0
-Act 4 Chest C	6	30	4					70	gld	32	Act 4 Junk	16	Act 4 Equip B	8	Act 4 Good	2																						0
-Act 5 Chest A	6	32	4					70	gld	32	Act 5 Junk	16	Act 5 Equip A	8	Act 5 Good	2																						0
-Act 5 Chest B	6	34	4					70	gld	32	Act 5 Junk	16	Act 5 Equip B	8	Act 5 Good	2																						0
-Act 5 Chest C	6	36	4					70	gld	32	Act 5 Junk	16	Act 5 Equip B	8	Act 5 Good	2																						0
-Act 1 (N) Chest A	6	38	4					70	gld	32	Act 1 (N) Junk	16	Act 1 (N) Equip A	8	Act 1 (N) Good	2																						0
-Act 1 (N) Chest B	6	40	4					70	gld	32	Act 1 (N) Junk	16	Act 1 (N) Equip B	8	Act 1 (N) Good	2																						0
-Act 1 (N) Chest C	6	42	4					70	gld	32	Act 1 (N) Junk	16	Act 1 (N) Equip B	8	Act 1 (N) Good	2																						0
-Act 2 (N) Chest A	6	44	4					70	gld	32	Act 2 (N) Junk	16	Act 2 (N) Equip A	8	Act 2 (N) Good	2																						0
-Act 2 (N) Chest B	6	46	4					70	gld	32	Act 2 (N) Junk	16	Act 2 (N) Equip B	8	Act 2 (N) Good	2																						0
-Act 2 (N) Chest C	6	48	4					70	gld	32	Act 2 (N) Junk	16	Act 2 (N) Equip B	8	Act 2 (N) Good	2																						0
-Act 3 (N) Chest A	6	50	4					70	gld	32	Act 3 (N) Junk	16	Act 3 (N) Equip A	8	Act 3 (N) Good	2																						0
-Act 3 (N) Chest B	6	52	4					70	gld	32	Act 3 (N) Junk	16	Act 3 (N) Equip B	8	Act 3 (N) Good	2																						0
-Act 3 (N) Chest C	6	54	4					70	gld	32	Act 3 (N) Junk	16	Act 3 (N) Equip B	8	Act 3 (N) Good	2																						0
-Act 4 (N) Chest A	6	56	4					70	gld	32	Act 4 (N) Junk	16	Act 4 (N) Equip A	8	Act 4 (N) Good	2																						0
-Act 4 (N) Chest B	6	58	4					70	gld	32	Act 4 (N) Junk	16	Act 4 (N) Equip B	8	Act 4 (N) Good	2																						0
-Act 4 (N) Chest C	6	60	4					70	gld	32	Act 4 (N) Junk	16	Act 4 (N) Equip C	8	Act 4 (N) Good	2																						0
-Act 5 (N) Chest A	6	62	4					70	gld	32	Act 5 (N) Junk	16	Act 5 (N) Equip A	8	Act 5 (N) Good	2																						0
-Act 5 (N) Chest B	6	64	4					70	gld	32	Act 5 (N) Junk	16	Act 5 (N) Equip B	8	Act 5 (N) Good	2																						0
-Act 5 (N) Chest C	6	66	4					70	gld	32	Act 5 (N) Junk	16	Act 5 (N) Equip B	8	Act 5 (N) Good	2																						0
-Act 1 (H) Chest A	6	68	4					70	gld	32	Act 1 (H) Junk	16	Act 1 (H) Equip A	8	Act 1 (H) Good	2																						0
-Act 1 (H) Chest B	6	70	4					70	gld	32	Act 1 (H) Junk	16	Act 1 (H) Equip B	8	Act 1 (H) Good	2																						0
-Act 1 (H) Chest C	6	71	4					70	gld	32	Act 1 (H) Junk	16	Act 1 (H) Equip B	8	Act 1 (H) Good	2																						0
-Act 2 (H) Chest A	6	72	4					70	gld	32	Act 2 (H) Junk	16	Act 2 (H) Equip A	8	Act 2 (H) Good	2																						0
-Act 2 (H) Chest B	6	74	4					70	gld	32	Act 2 (H) Junk	16	Act 2 (H) Equip B	8	Act 2 (H) Good	2																						0
-Act 2 (H) Chest C	6	75	4					70	gld	32	Act 2 (H) Junk	16	Act 2 (H) Equip B	8	Act 2 (H) Good	2																						0
-Act 3 (H) Chest A	6	76	4					70	gld	32	Act 3 (H) Junk	16	Act 3 (H) Equip A	8	Act 3 (H) Good	2																						0
-Act 3 (H) Chest B	6	78	4					70	gld	32	Act 3 (H) Junk	16	Act 3 (H) Equip B	8	Act 3 (H) Good	2																						0
-Act 3 (H) Chest C	6	79	4					70	gld	32	Act 3 (H) Junk	16	Act 3 (H) Equip B	8	Act 3 (H) Good	2																						0
-Act 4 (H) Chest A	6	80	4					70	gld	32	Act 4 (H) Junk	16	Act 4 (H) Equip A	8	Act 4 (H) Good	2																						0
-Act 4 (H) Chest B	6	81	4					70	gld	32	Act 4 (H) Junk	16	Act 4 (H) Equip B	8	Act 4 (H) Good	2																						0
-Act 4 (H) Chest C	6	82	4					70	gld	32	Act 4 (H) Junk	16	Act 4 (H) Equip B	8	Act 4 (H) Good	2																						0
-Act 5 (H) Chest A	6	83	4					70	gld	32	Act 5 (H) Junk	16	Act 5 (H) Equip A	8	Act 5 (H) Good	2																						0
-Act 5 (H) Chest B	6	84	4					70	gld	32	Act 5 (H) Junk	16	Act 5 (H) Equip B	8	Act 5 (H) Good	2																						0
-Act 5 (H) Chest C	6	85	4					70	gld	32	Act 5 (H) Junk	16	Act 5 (H) Equip B	8	Act 5 (H) Good	2																						0
+Act 1 Chest A	6	0	4					46	gld	32	Act 1 Junk	32	Act 1 Equip A	16	Act 1 Good	2																						0
+Act 1 Chest B	6	5	4					46	gld	32	Act 1 Junk	32	Act 1 Equip B	16	Act 1 Good	2																						0
+Act 1 Chest C	6	9	4					46	gld	32	Act 1 Junk	24	Act 2 Junk	8	Act 1 Equip C	16	Act 1 Good	2																				0
+Act 2 Chest A	6	12	4					46	gld	32	Act 2 Junk	32	Act 2 Equip A	16	Act 2 Good	2																						0
+Act 2 Chest B	6	15	4					46	gld	32	Act 2 Junk	32	Act 2 Equip B	16	Act 2 Good	2																						0
+Act 2 Chest C	6	18	4					46	gld	32	Act 2 Junk	24	Act 3 Junk	8	Act 2 Equip C	16	Act 2 Good	2																				0
+Act 3 Chest A	6	20	4					46	gld	32	Act 3 Junk	32	Act 3 Equip A	16	Act 3 Good	2																						0
+Act 3 Chest B	6	22	4					46	gld	32	Act 3 Junk	32	Act 3 Equip B	16	Act 3 Good	2																						0
+Act 3 Chest C	6	24	4					46	gld	32	Act 3 Junk	32	Act 3 Equip C	16	Act 3 Good	2																						0
+Act 4 Chest A	6	26	4					46	gld	32	Act 4 Junk	32	Act 4 Equip A	16	Act 4 Good	2																						0
+Act 4 Chest B	6	28	4					46	gld	32	Act 4 Junk	32	Act 4 Equip B	16	Act 4 Good	2																						0
+Act 4 Chest C	6	30	4					46	gld	32	Act 4 Junk	32	Act 4 Equip B	16	Act 4 Good	2																						0
+Act 5 Chest A	6	32	4					46	gld	32	Act 5 Junk	32	Act 5 Equip A	16	Act 5 Good	2																						0
+Act 5 Chest B	6	34	4					46	gld	32	Act 5 Junk	32	Act 5 Equip B	16	Act 5 Good	2																						0
+Act 5 Chest C	6	36	4					46	gld	32	Act 5 Junk	32	Act 5 Equip B	16	Act 5 Good	2																						0
+Act 1 (N) Chest A	6	38	4					46	gld	32	Act 1 (N) Junk	32	Act 1 (N) Equip A	16	Act 1 (N) Good	2																						0
+Act 1 (N) Chest B	6	40	4					46	gld	32	Act 1 (N) Junk	32	Act 1 (N) Equip B	16	Act 1 (N) Good	2																						0
+Act 1 (N) Chest C	6	42	4					46	gld	32	Act 1 (N) Junk	32	Act 1 (N) Equip B	16	Act 1 (N) Good	2																						0
+Act 2 (N) Chest A	6	44	4					46	gld	32	Act 2 (N) Junk	32	Act 2 (N) Equip A	16	Act 2 (N) Good	2																						0
+Act 2 (N) Chest B	6	46	4					46	gld	32	Act 2 (N) Junk	32	Act 2 (N) Equip B	16	Act 2 (N) Good	2																						0
+Act 2 (N) Chest C	6	48	4					46	gld	32	Act 2 (N) Junk	32	Act 2 (N) Equip B	16	Act 2 (N) Good	2																						0
+Act 3 (N) Chest A	6	50	4					46	gld	32	Act 3 (N) Junk	32	Act 3 (N) Equip A	16	Act 3 (N) Good	2																						0
+Act 3 (N) Chest B	6	52	4					46	gld	32	Act 3 (N) Junk	32	Act 3 (N) Equip B	16	Act 3 (N) Good	2																						0
+Act 3 (N) Chest C	6	54	4					46	gld	32	Act 3 (N) Junk	32	Act 3 (N) Equip B	16	Act 3 (N) Good	2																						0
+Act 4 (N) Chest A	6	56	4					46	gld	32	Act 4 (N) Junk	32	Act 4 (N) Equip A	16	Act 4 (N) Good	2																						0
+Act 4 (N) Chest B	6	58	4					46	gld	32	Act 4 (N) Junk	32	Act 4 (N) Equip B	16	Act 4 (N) Good	2																						0
+Act 4 (N) Chest C	6	60	4					46	gld	32	Act 4 (N) Junk	32	Act 4 (N) Equip C	16	Act 4 (N) Good	2																						0
+Act 5 (N) Chest A	6	62	4					46	gld	32	Act 5 (N) Junk	32	Act 5 (N) Equip A	16	Act 5 (N) Good	2																						0
+Act 5 (N) Chest B	6	64	4					46	gld	32	Act 5 (N) Junk	32	Act 5 (N) Equip B	16	Act 5 (N) Good	2																						0
+Act 5 (N) Chest C	6	66	4					46	gld	32	Act 5 (N) Junk	32	Act 5 (N) Equip B	16	Act 5 (N) Good	2																						0
+Act 1 (H) Chest A	6	68	4					46	gld	32	Act 1 (H) Junk	32	Act 1 (H) Equip A	16	Act 1 (H) Good	2																						0
+Act 1 (H) Chest B	6	70	4					46	gld	32	Act 1 (H) Junk	32	Act 1 (H) Equip B	16	Act 1 (H) Good	2																						0
+Act 1 (H) Chest C	6	71	4					46	gld	32	Act 1 (H) Junk	32	Act 1 (H) Equip B	16	Act 1 (H) Good	2																						0
+Act 2 (H) Chest A	6	72	4					46	gld	32	Act 2 (H) Junk	32	Act 2 (H) Equip A	16	Act 2 (H) Good	2																						0
+Act 2 (H) Chest B	6	74	4					46	gld	32	Act 2 (H) Junk	32	Act 2 (H) Equip B	16	Act 2 (H) Good	2																						0
+Act 2 (H) Chest C	6	75	4					46	gld	32	Act 2 (H) Junk	32	Act 2 (H) Equip B	16	Act 2 (H) Good	2																						0
+Act 3 (H) Chest A	6	76	4					46	gld	32	Act 3 (H) Junk	32	Act 3 (H) Equip A	16	Act 3 (H) Good	2																						0
+Act 3 (H) Chest B	6	78	4					46	gld	32	Act 3 (H) Junk	32	Act 3 (H) Equip B	16	Act 3 (H) Good	2																						0
+Act 3 (H) Chest C	6	79	4					46	gld	32	Act 3 (H) Junk	32	Act 3 (H) Equip B	16	Act 3 (H) Good	2																						0
+Act 4 (H) Chest A	6	80	4					46	gld	32	Act 4 (H) Junk	32	Act 4 (H) Equip A	16	Act 4 (H) Good	2																						0
+Act 4 (H) Chest B	6	81	4					46	gld	32	Act 4 (H) Junk	32	Act 4 (H) Equip B	16	Act 4 (H) Good	2																						0
+Act 4 (H) Chest C	6	82	4					46	gld	32	Act 4 (H) Junk	32	Act 4 (H) Equip B	16	Act 4 (H) Good	2																						0
+Act 5 (H) Chest A	6	83	4					46	gld	32	Act 5 (H) Junk	32	Act 5 (H) Equip A	16	Act 5 (H) Good	2																						0
+Act 5 (H) Chest B	6	84	4					46	gld	32	Act 5 (H) Junk	32	Act 5 (H) Equip B	16	Act 5 (H) Good	2																						0
+Act 5 (H) Chest C	6	85	4					46	gld	32	Act 5 (H) Junk	32	Act 5 (H) Equip B	16	Act 5 (H) Good	2																						0
 Act 1 H2H A	7	0	1					202	gld	4	Act 1 Melee A	16	Act 1 Junk	32	Act 1 Good	2																						0
 Act 1 H2H B	7	5	1					202	gld	4	Act 1 Melee B	16	Act 1 Junk	32	Act 1 Good	2																						0
 Act 1 H2H C	7	9	1					202	gld	4	Act 1 Melee C	16	Act 1 Junk	32	Act 1 Good	2																						0
