@@ -5,6 +5,13 @@ Scroll			1						tsc	1	isc	3																										0
 Throw Potion 1			1						opl	5	gpl	3																										0
 Throw Potion 2			1						opm	5	gpm	3																										0
 Throw Potion 3			1						ops	5	gps	3																										0
+Monster Part			1						hrt	1	brz	1	jaw	1	eyz	1	spe	1	fng	1																		0
+Monster Part Horn			1						Monster Part	5	hrn	1																										0
+Monster Part Tail			1						Monster Part	5	tal	1																										0
+Creature			1					89	Monster Part	10	Herbs	1																										0
+Creature Horn			1					89	Monster Part Horn	10	Herbs	1																										0
+Creature Tail			1					89	Monster Part Tail	10	Herbs	1																										0
+Creature Horn Tail			1					89	Monster Part Horn	5	Monster Part Tail	5	Herbs	1																								0
 Gold			1						gld	1																												0
 Jewelry A			1						rin	8	amu	4	jew	2	cm3	2	cm2	2	cm1	2																		0
 Jewelry B			1						rin	8	amu	4	jew	2	cm3	2	cm2	2	cm1	2																		0
@@ -330,49 +337,49 @@ Act 4 (H) Good	5	82	1						Jewelry C	60	Chipped Gem	4	Flawed Gem	10	Normal Gem	1
 Act 5 (H) Good	5	85	1						Jewelry C	60	Chipped Gem	4	Flawed Gem	10	Normal Gem	14	Flawless Gem	28	Runes 17	14																		0
 Act 1 Chest A	6	0	4					29	gld	25	Act 1 Junk	30	Act 1 Equip A	15	Act 1 Good	1																						0
 Act 1 Chest B	6	5	4					29	gld	25	Act 1 Junk	30	Act 1 Equip B	15	Act 1 Good	1																						0
-Act 1 Chest C	6	9	4					29	gld	25	Act 1 Junk	20	Act 2 Junk	10	Act 1 Equip C	15	Act 1 Good	1																				0
+Act 1 Chest C	6	9	4					28	gld	25	Act 1 Junk	20	Act 2 Junk	10	Act 1 Equip C	15	Act 1 Good	2																				0
 Act 2 Chest A	6	12	4					29	gld	25	Act 2 Junk	30	Act 2 Equip A	15	Act 2 Good	1																						0
 Act 2 Chest B	6	15	4					29	gld	25	Act 2 Junk	30	Act 2 Equip B	15	Act 2 Good	1																						0
-Act 2 Chest C	6	18	4					29	gld	25	Act 2 Junk	20	Act 3 Junk	10	Act 2 Equip C	15	Act 2 Good	1																				0
+Act 2 Chest C	6	18	4					28	gld	25	Act 2 Junk	20	Act 3 Junk	10	Act 2 Equip C	15	Act 2 Good	2																				0
 Act 3 Chest A	6	20	4					29	gld	25	Act 3 Junk	30	Act 3 Equip A	15	Act 3 Good	1																						0
 Act 3 Chest B	6	22	4					29	gld	25	Act 3 Junk	30	Act 3 Equip B	15	Act 3 Good	1																						0
-Act 3 Chest C	6	24	4					29	gld	25	Act 3 Junk	30	Act 3 Equip C	15	Act 3 Good	1																						0
+Act 3 Chest C	6	24	4					28	gld	25	Act 3 Junk	30	Act 3 Equip C	15	Act 3 Good	2																						0
 Act 4 Chest A	6	26	4					29	gld	25	Act 4 Junk	30	Act 4 Equip A	15	Act 4 Good	1																						0
 Act 4 Chest B	6	28	4					29	gld	25	Act 4 Junk	30	Act 4 Equip B	15	Act 4 Good	1																						0
-Act 4 Chest C	6	30	4					24	gld	25	Act 4 Junk	30	Act 4 Equip B	20	Act 4 Good	1																						0
+Act 4 Chest C	6	30	4					23	gld	25	Act 4 Junk	30	Act 4 Equip B	20	Act 4 Good	2																						0
 Act 5 Chest A	6	32	4					29	gld	25	Act 5 Junk	30	Act 5 Equip A	15	Act 5 Good	1																						0
 Act 5 Chest B	6	34	4					29	gld	25	Act 5 Junk	30	Act 5 Equip B	15	Act 5 Good	1																						0
-Act 5 Chest C	6	36	4					24	gld	25	Act 5 Junk	30	Act 5 Equip B	20	Act 5 Good	1																						0
+Act 5 Chest C	6	36	4					23	gld	25	Act 5 Junk	30	Act 5 Equip B	20	Act 5 Good	2																						0
 Act 1 (N) Chest A	6	38	4					29	gld	25	Act 1 (N) Junk	30	Act 1 (N) Equip A	15	Act 1 (N) Good	1																						0
 Act 1 (N) Chest B	6	40	4					29	gld	25	Act 1 (N) Junk	30	Act 1 (N) Equip B	15	Act 1 (N) Good	1																						0
-Act 1 (N) Chest C	6	42	4					24	gld	25	Act 1 (N) Junk	30	Act 1 (N) Equip B	20	Act 1 (N) Good	1																						0
+Act 1 (N) Chest C	6	42	4					23	gld	25	Act 1 (N) Junk	30	Act 1 (N) Equip B	20	Act 1 (N) Good	2																						0
 Act 2 (N) Chest A	6	44	4					29	gld	25	Act 2 (N) Junk	30	Act 2 (N) Equip A	15	Act 2 (N) Good	1																						0
 Act 2 (N) Chest B	6	46	4					29	gld	25	Act 2 (N) Junk	30	Act 2 (N) Equip B	15	Act 2 (N) Good	1																						0
-Act 2 (N) Chest C	6	48	4					24	gld	25	Act 2 (N) Junk	30	Act 2 (N) Equip B	20	Act 2 (N) Good	1																						0
+Act 2 (N) Chest C	6	48	4					23	gld	25	Act 2 (N) Junk	30	Act 2 (N) Equip B	20	Act 2 (N) Good	2																						0
 Act 3 (N) Chest A	6	50	4					29	gld	25	Act 3 (N) Junk	30	Act 3 (N) Equip A	15	Act 3 (N) Good	1																						0
 Act 3 (N) Chest B	6	52	4					29	gld	25	Act 3 (N) Junk	30	Act 3 (N) Equip B	15	Act 3 (N) Good	1																						0
-Act 3 (N) Chest C	6	54	4					24	gld	25	Act 3 (N) Junk	30	Act 3 (N) Equip B	20	Act 3 (N) Good	1																						0
+Act 3 (N) Chest C	6	54	4					23	gld	25	Act 3 (N) Junk	30	Act 3 (N) Equip B	20	Act 3 (N) Good	2																						0
 Act 4 (N) Chest A	6	56	4					29	gld	25	Act 4 (N) Junk	30	Act 4 (N) Equip A	15	Act 4 (N) Good	1																						0
 Act 4 (N) Chest B	6	58	4					29	gld	25	Act 4 (N) Junk	30	Act 4 (N) Equip B	15	Act 4 (N) Good	1																						0
-Act 4 (N) Chest C	6	60	4					29	gld	25	Act 4 (N) Junk	30	Act 4 (N) Equip C	15	Act 4 (N) Good	1																						0
+Act 4 (N) Chest C	6	60	4					28	gld	25	Act 4 (N) Junk	30	Act 4 (N) Equip C	15	Act 4 (N) Good	2																						0
 Act 5 (N) Chest A	6	62	4					29	gld	25	Act 5 (N) Junk	30	Act 5 (N) Equip A	15	Act 5 (N) Good	1																						0
 Act 5 (N) Chest B	6	64	4					29	gld	25	Act 5 (N) Junk	30	Act 5 (N) Equip B	15	Act 5 (N) Good	1																						0
-Act 5 (N) Chest C	6	66	4					24	gld	25	Act 5 (N) Junk	30	Act 5 (N) Equip B	20	Act 5 (N) Good	1																						0
+Act 5 (N) Chest C	6	66	4					23	gld	25	Act 5 (N) Junk	30	Act 5 (N) Equip B	20	Act 5 (N) Good	2																						0
 Act 1 (H) Chest A	6	68	4					29	gld	25	Act 1 (H) Junk	30	Act 1 (H) Equip A	15	Act 1 (H) Good	1																						0
 Act 1 (H) Chest B	6	70	4					29	gld	25	Act 1 (H) Junk	30	Act 1 (H) Equip B	15	Act 1 (H) Good	1																						0
-Act 1 (H) Chest C	6	71	4					24	gld	25	Act 1 (H) Junk	30	Act 1 (H) Equip B	20	Act 1 (H) Good	1																						0
+Act 1 (H) Chest C	6	71	4					23	gld	25	Act 1 (H) Junk	30	Act 1 (H) Equip B	20	Act 1 (H) Good	2																						0
 Act 2 (H) Chest A	6	72	4					29	gld	25	Act 2 (H) Junk	30	Act 2 (H) Equip A	15	Act 2 (H) Good	1																						0
 Act 2 (H) Chest B	6	74	4					29	gld	25	Act 2 (H) Junk	30	Act 2 (H) Equip B	15	Act 2 (H) Good	1																						0
-Act 2 (H) Chest C	6	75	4					24	gld	25	Act 2 (H) Junk	30	Act 2 (H) Equip B	20	Act 2 (H) Good	1																						0
+Act 2 (H) Chest C	6	75	4					23	gld	25	Act 2 (H) Junk	30	Act 2 (H) Equip B	20	Act 2 (H) Good	2																						0
 Act 3 (H) Chest A	6	76	4					29	gld	25	Act 3 (H) Junk	30	Act 3 (H) Equip A	15	Act 3 (H) Good	1																						0
 Act 3 (H) Chest B	6	78	4					29	gld	25	Act 3 (H) Junk	30	Act 3 (H) Equip B	15	Act 3 (H) Good	1																						0
-Act 3 (H) Chest C	6	79	4					24	gld	25	Act 3 (H) Junk	30	Act 3 (H) Equip B	20	Act 3 (H) Good	1																						0
+Act 3 (H) Chest C	6	79	4					23	gld	25	Act 3 (H) Junk	30	Act 3 (H) Equip B	20	Act 3 (H) Good	2																						0
 Act 4 (H) Chest A	6	80	4					29	gld	25	Act 4 (H) Junk	30	Act 4 (H) Equip A	15	Act 4 (H) Good	1																						0
 Act 4 (H) Chest B	6	81	4					29	gld	25	Act 4 (H) Junk	30	Act 4 (H) Equip B	15	Act 4 (H) Good	1																						0
-Act 4 (H) Chest C	6	82	4					24	gld	25	Act 4 (H) Junk	30	Act 4 (H) Equip B	20	Act 4 (H) Good	1																						0
+Act 4 (H) Chest C	6	82	4					23	gld	25	Act 4 (H) Junk	30	Act 4 (H) Equip B	20	Act 4 (H) Good	2																						0
 Act 5 (H) Chest A	6	83	4					29	gld	25	Act 5 (H) Junk	30	Act 5 (H) Equip A	15	Act 5 (H) Good	1																						0
 Act 5 (H) Chest B	6	84	4					29	gld	25	Act 5 (H) Junk	30	Act 5 (H) Equip B	15	Act 5 (H) Good	1																						0
-Act 5 (H) Chest C	6	85	4					24	gld	25	Act 5 (H) Junk	30	Act 5 (H) Equip B	20	Act 5 (H) Good	1																						0
+Act 5 (H) Chest C	6	85	4					23	gld	25	Act 5 (H) Junk	30	Act 5 (H) Equip B	20	Act 5 (H) Good	2																						0
 Act 1 H2H A	7	0	1					202	gld	4	Act 1 Melee A	16	Act 1 Junk	32	Act 1 Good	2																						0
 Act 1 H2H B	7	5	1					202	gld	4	Act 1 Melee B	16	Act 1 Junk	32	Act 1 Good	2																						0
 Act 1 H2H C	7	9	1					202	gld	4	Act 1 Melee C	16	Act 1 Junk	32	Act 1 Good	2																						0
@@ -752,27 +759,27 @@ Act 4 (H) Unique B	15	80	-4					0	Act 4 (H) Uitem B	1	Act 4 (H) Cpot B	2								
 Act 5 (H) Unique A	15	81	-4					0	Act 5 (H) Uitem A	1	Act 5 (H) Cpot A	2																										0
 Act 5 (H) Unique B	15	83	-4					0	Act 5 (H) Uitem B	1	Act 5 (H) Cpot B	2																										0
 Act 5 (H) Unique C	15	85	-4					0	Act 5 (H) Uitem C	1	Act 5 (H) Cpot C	2																										0
-Quill 1	16	0	1					31	Creature	1																												0
-Quill 2	16	4	1					31	Creature	1																												0
-Quill 3	16	8	1					31	Creature	1																												0
-Quill 4	16	12	1					31	Creature	1																												0
-Quill 5	16	20	1					31	Creature	1																												0
-Quill 1 (N)	16	32	1					31	Creature	1																												0
-Quill 2 (N)	16	35	1					31	Creature	1																												0
-Quill 3 (N)	16	38	1					31	Creature	1																												0
-Quill 4 (N)	16	40	1					31	Creature	1																												0
-Quill 5 (N)	16	46	1					31	Creature	1																												0
-Quill 1 (H)	16	60	1					31	Creature	1																												0
-Quill 2 (H)	16	62	1					31	Creature	1																												0
-Quill 3 (H)	16	65	1					31	Creature	1																												0
-Quill 4 (H)	16	68	1					31	Creature	1																												0
-Quill 5 (H)	16	85	1					31	Creature	1																												0
-Swarm 1	17	0	1					63	Creature	1																												0
-Swarm 2	17	20	1					63	Creature	1																												0
-Swarm 1 (N)	17	40	1					63	Creature	1																												0
-Swarm 2 (N)	17	46	1					63	Creature	1																												0
-Swarm 1 (H)	17	68	1					63	Creature	1																												0
-Swarm 2 (H)	17	74	1					63	Creature	1																												0
+Quill 1	16	0	-1						Creature	9	qll	1																										0
+Quill 2	16	4	-1						Creature	9	qll	1																										0
+Quill 3	16	8	-1						Creature	9	qll	1																										0
+Quill 4	16	12	-1						Creature	9	qll	1																										0
+Quill 5	16	20	-1						Creature	9	qll	1																										0
+Quill 1 (N)	16	32	-1						Creature	9	qll	1																										0
+Quill 2 (N)	16	35	-1						Creature	9	qll	1																										0
+Quill 3 (N)	16	38	-1						Creature	9	qll	1																										0
+Quill 4 (N)	16	40	-1						Creature	9	qll	1																										0
+Quill 5 (N)	16	46	-1						Creature	9	qll	1																										0
+Quill 1 (H)	16	60	-1						Creature	9	qll	1																										0
+Quill 2 (H)	16	62	-1						Creature	9	qll	1																										0
+Quill 3 (H)	16	65	-1						Creature	9	qll	1																										0
+Quill 4 (H)	16	68	-1						Creature	9	qll	1																										0
+Quill 5 (H)	16	85	-1					1	Creature	9	qll	1																										0
+Swarm 1	17	0	-1					1	Creature	0																												0
+Swarm 2	17	20	-1					1	Creature	0																												0
+Swarm 1 (N)	17	40	-1					1	Creature	0																												0
+Swarm 2 (N)	17	46	-1					1	Creature	0																												0
+Swarm 1 (H)	17	68	-1					1	Creature	0																												0
+Swarm 2 (H)	17	74	-1					1	Creature	0																												0
 Andariel			7	983	983	983	1024	19	gld,mul=1280	11	Act 2 Equip A	19	Act 2 Junk	15	Act 2 Good	3																						0
 Andariel (N)			7	983	983	983	1024	19	gld,mul=1536	11	Act 2 (N) Equip A	19	Act 2 (N) Junk	15	Act 2 (N) Good	3																						0
 Andariel (H)			7	983	983	983	1024	19	gld,mul=2048	11	Act 2 (H) Equip A	19	Act 2 (H) Junk	15	Act 2 (H) Good	3	tes	1																				0
@@ -1350,13 +1357,12 @@ Act 4 (H) Herald C	41	87	-6	800	800	850	1024	0	Act 4 (H) Herald Item K	2	Act 4 (
 Act 5 (H) Herald A	41	90	-6	800	800	850	1024	0	Act 5 (H) Herald Item L	2	Act 5 (H) Herald Item L - 1 Extra	1	Act 5 (H) Herald Item L - 2 Extra	1	Act 5 (H) Cpot A	2																						0
 Act 5 (H) Herald B	41	93	-6	800	800	850	1024	0	Act 5 (H) Herald Item M	2	Act 5 (H) Herald Item M - 1 Extra	1	Act 5 (H) Herald Item M - 2 Extra	1	Act 5 (H) Cpot B	2																						0
 Act 5 (H) Herald C	41	96	-6	800	800	850	1024	0	Act 5 (H) Herald Item N	2	Act 5 (H) Herald Item N - 1 Extra	1	Act 5 (H) Herald Item N - 2 Extra	1	Act 5 (H) Cpot C	2																						0
-Creature			1					49	Herbs	1																												0
-Fallen A	7	0	1					79	gld	8	Act 1 Melee A	12	Act 1 Junk	16	Act 1 Good	1	tc0	12																				0
-Fallen B	7	5	1					79	gld	8	Act 1 Melee B	12	Act 1 Junk	16	Act 1 Good	1	tc0	12																				0
-Fallen C	7	9	1					79	gld	8	Act 1 Melee C	12	Act 1 Junk	16	Act 1 Good	1	tc0	12																				0
-Fallen (N) A	7	38	1					79	gld	8	Act 1 (N) Melee A	12	Act 1 (N) Junk	16	Act 1 (N) Good	1	tc0	12																				0
-Fallen (N) B	7	40	1					79	gld	8	Act 1 (N) Melee B	12	Act 1 (N) Junk	16	Act 1 (N) Good	1	tc0	12																				0
-Fallen (N) C	7	41	1					79	gld	8	Act 1 (N) Melee B	12	Act 1 (N) Junk	16	Act 1 (N) Good	1	tc0	12																				0
-Fallen (H) A	7	63	1					79	gld	8	Act 1 (H) Melee A	12	Act 1 (H) Junk	16	Act 1 (H) Good	1	tc0	12																				0
-Fallen (H) B	7	66	1					79	gld	8	Act 1 (H) Melee B	12	Act 1 (H) Junk	16	Act 1 (H) Good	1	tc0	12																				0
-Fallen (H) C	7	68	1					79	gld	8	Act 1 (H) Melee B	12	Act 1 (H) Junk	16	Act 1 (H) Good	1	tc0	12																				0
+Fallen A	7	0	1						Act 1 H2H A	8	Monster Part	1	tc0	1																								0
+Fallen B	7	5	1						Act 1 H2H B	8	Monster Part	1	tc0	1																								0
+Fallen C	7	9	1						Act 1 H2H C	8	Monster Part	1	tc0	1																								0
+Fallen (N) A	7	38	1						Act 1 (N) H2H A	8	Monster Part	1	tc0	1																								0
+Fallen (N) B	7	40	1						Act 1 (N) H2H B	8	Monster Part	1	tc0	1																								0
+Fallen (N) C	7	41	1						Act 1 (N) H2H C 	8	Monster Part	1	tc0	1																								0
+Fallen (H) A	7	63	1						Act 1 (H) H2H A	8	Monster Part	1	tc0	1																								0
+Fallen (H) B	7	66	1						Act 1 (H) H2H B	8	Monster Part	1	tc0	1																								0
+Fallen (H) C	7	68	1						Act 1 (H) H2H C	8	Monster Part	1	tc0	1																								0
