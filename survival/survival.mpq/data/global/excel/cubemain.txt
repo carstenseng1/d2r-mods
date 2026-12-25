@@ -246,3 +246,7 @@ Wirt's Leg + Tome of Town Portal -> Portal to The Secret Cow Level	1				0	28				
 4 Monster Parts (Any) -> Identify Scroll	1				100					4	body,qty=4							isc																																																																																							0
 8 Monster Parts (Any) -> Town Portal Scroll	1				100					8	body,qty=8							tsc																																																																																							0
 12 Monster Parts (Any) -> Elixer	1				100					12	body,qty=12							elx																																																																																							0
+2 Antidote Potions -> Thawing Potion	1				100					2	yps,qty=2							wms																																																																																							0
+2 Thawing Potions -> Extinguishing Potion	1				100					2	wms,qty=2							rp1																																																																																							0
+2 Extinguishing Potions -> Grounding Potion	1				100					2	rp1,qty=2							rp2																																																																																							0
+2 Grounding Potions -> Antidote Potion	1				100					2	rp2,qty=2							yps																																																																																							0
