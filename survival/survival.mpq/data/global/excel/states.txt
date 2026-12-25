@@ -269,3 +269,4 @@ skill_passive_29	267																																																												
 skill_passive_30	268																																																																									0
 skill_kick	269																																																																									0
 skill_defend	270													1																																				skill_armor_percent																								0
+elixer	271																																										shrine_experience	shrine_shimmer00																														0
